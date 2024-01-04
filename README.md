@@ -1,48 +1,41 @@
 # TXSiri -- the greatest mind in the universe
 
-klesomik (2015)
+## Task description
 
-## Цели и задачи работы
+The task was to develop an expert system which can guess user's objects.
+The ability to accumulate new information and export data stored in the system into a graphical format was also a necessary requirement.
 
-Целью работы являлась разработка экспертной системы, способной отгадывать объекты пользователя.
+## Interaction with a system
 
-Также необходимым требованием была способность накопления новой информации и экспорт  данных, хранимых в системе в графический формат.
+The program welcomes the user and suggests to guess an object.
+The user guesses the object and TxSiri starts to ask questions about the object on which the user must answer "yes" or "no".
+This functionality is similar to popular game [Akinator](https://en.akinator.com/).
 
-## Взаимодействие с системой
+In the end if TxSiri guessed the object then TxSiri wins otherwise TxSiri suggests the user to input object's name and it's unique quality.
+So, TxSiri remembers a new object and in the future games TxSiri can guess it.
 
-Программа приветствует пользователя и предлягает ему загадать любой объект.
-Пользователь загадывает объект и TxSiri начинает задавать вопросы об объекте,на которых пользователь должен отвечать либо "да", либо "нет".
+Also TxSiri can define objects which are stored in its database.
 
-По данной функциональности TxSiri напоминает популярную в интернете игру [Акинатор](https://en.akinator.com/).
+TxSiri can guess an object to allow a user to guess it by its definition.
 
-В итоге, если TxSiri угадывает объект, то она победила, а иначе она предложит пользователю сообщить неизвестный объект и его уникальное свойство. Таким образом система запомнит новый объект и в будущем она сможет его отгадать.
+In any moment the user can ask TxSiri to print the database and TxSiri will do it in graphic format.
 
-Помимо этого TxSiri также умеет давать определение объекта, находящегося у нее в базе.
+## Project relevance
 
-И еще она умеет сама загадывать объект, предоставляя пользователю возможности самому отгадать объект по его описанию.
+Nowadays expert systems are increasingly in demand for many practical tasks to automate routine processes.
+For example, it medicine such systems help diagnose symptoms of illness without a doctor.
 
-Также в любой мемент времени можно запросить базу объектов у системы и она распечатает ее в графическом формате.
+## What's inside?
 
-## Актуальность работы
+A binary tree was chosen as the data structure to store the information.
 
-В настоящее время экспертные системы пользуются все большим спросом для многих практических задач, с целью автоматизации рутинного процесса.
+## Platform
 
-Например в медицине данные системы помогают без участия человека по симптимам болезни поставить диагноз.
+This program can only be compiled and run on Windows OC.
+This is due to the fact that TxSiri says the all inputed phrases and this function works through system calls in Windows.
+Also TxSiri uses TXLib library which also uses WinAPI.
 
-## А что под капотом?
+## Results
 
-В качестве структуры данных для хранения информации было выбрано бинарное дерево.
-
-## Платформа
-
-Данная программа может быть скомпилирована и запущена только на OC Windows.
-
-Это обусловлено тем, что TxSiri голосом озвучивает все введенные фразы, а эта функция работает благодаря системным вызовам в Windows.
-
-Также TxSiri использует библиотеку TXLib, которая в свою очередь использует WinAPI.
-
-## Результаты
-
-Данный проект был разработан в августе 2015 года в ОЦ Сириус.
-
-Объем кода составил 1 KLOC на языке C++.
+This project was developed in August 2015.
+The code size is 1 KLOC on C++.
