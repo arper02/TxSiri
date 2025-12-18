@@ -47,6 +47,8 @@
 
 [Презентация проекта](./docs/slides.pdf)
 
+[Демонстрация работы проекта](./docs/project_demo.mp4)
+
 [![Демонстрация работы проекта](./docs/project_demo_thumbnail.jpg)](./docs/project_demo.mp4)
 
 [Публикация результатов работы](https://ded32.net.ru/news/2015-09-02-77)
