@@ -47,9 +47,7 @@
 
 [Презентация проекта](./docs/slides.pdf)
 
-<video src="./docs/project_demo.mp4" title="Демонстрация работы проекта" width="600" controls muted>
-  Your browser does not support the video tag.
-</video>
+[![Демонстрация работы проекта](./docs/project_demo_thumbnail.jpg)](./docs/project_demo.mp4)
 
 [Публикация результатов работы](https://ded32.net.ru/news/2015-09-02-77)
 
