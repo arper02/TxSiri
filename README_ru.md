@@ -47,7 +47,9 @@
 
 [Презентация проекта](./docs/slides.pdf)
 
-![Демонстрация работы проекта](https://github.com/arper02/TxSiri/raw/refs/heads/master/docs/project_demo.mp4)
+<video src="./docs/project_demo.mp4" title="Демонстрация работы проекта" width="600" controls muted>
+  Your browser does not support the video tag.
+</video>
 
 [Публикация результатов работы](https://ded32.net.ru/news/2015-09-02-77)
 
